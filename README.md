@@ -12,16 +12,6 @@ A responsive, static website for Ameya Home Decos, a home interiors and renovati
 - `contact.html` — Web3Forms enquiry form, WhatsApp chat link and Navi Mumbai map.
 - Responsive navigation, keyboard focus states, skip link, reduced-motion support, image alt text and page metadata.
 
-## Run locally
-
-Open `index.html` in a browser. For a local web server, open PowerShell in this folder and run:
-
-```powershell
-py -m http.server 8000
-```
-
-Then visit <http://localhost:8000>. Stop the server with Ctrl+C.
-
 ## Publish on GitHub Pages
 
 1. Sign in to GitHub and create a new repository. For a project site, choose a repository name such as `ameya-home-decos`. Do not initialize with a README if you already have this project folder.
@@ -56,6 +46,5 @@ The form currently posts to Web3Forms using the access key present in the origin
 
 Keep original files backed up. Before uploading, resize photos to the maximum display size needed (about 1600–2000 px on the long edge for large portfolio images), export photographs as WebP or optimized JPEG, and use PNG only where transparency is needed. Aim for roughly 200–400 KB per large image where quality allows. Preserve aspect ratio and check visual quality after compression. This project currently retains the supplied images as-is; its two MP4 videos are not embedded in the new pages.
 
-## Notes
+## Link to website
 
-Existing project descriptions and client testimonials were retained. The testimonials are published as supplied, so verify their wording and permission before deployment. The map is centered on Navi Mumbai because no street address was provided. Add real social profile links and the business WhatsApp number when available.
