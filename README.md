@@ -48,3 +48,4 @@ Keep original files backed up. Before uploading, resize photos to the maximum di
 
 ## Link to website
 
+https://ameya1953.github.io/ameya-home-decos/
